@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Split & Share</h1>
+        <p>
+            Quickly calculate the tip and total for any bill.<br>
+            Split the cost among your group with ease.<br>
+            Adjust service quality to see updated totals instantly.
+        </p>
+    </header>
+    <div class="container">
+        <div class="calculator">
+            <div class="input-group">
+                <label for="bill" id="bill-amount-label">Bill Amount</label>
+                <input type="number" id="bill-amount-input" placeholder="e.g., 242">
+            </div>
+            <div class="input-group">
+                <label for="rating" id="service-rating">Service Rating</label>
+                <select id="service-rating-select">
+                    <option value="20">Excellent - (20%)</option>
+                    <option value="10">Good - (10%)</option>
+                    <option value="0">Worst - (0%)</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label for="number-of-people" id="number-of-people-label">Number of People</label>
+                <input type="number" id="number-of-people" placeholder="e.g., 3">
+            </div>
+            <button id="split-button">Split Bill</button>
+        </div>
+        <div class="result">
+            <h3 class="result-heading">Breakdown</h3>
+            <div class="result-grid">
+                <div class="result-group">
+                    <label for="tip-amount">Tip Amount</label>
+                    <span id="tip-amount-value">0.00</span>
+                </div>
+                <div class="result-group">
+                    <label for="total-bill">Total Bill</label>
+                    <span id="total-bill-value">0.00</span>
+                </div>
+                <div class="result-group">
+                    <label for="per-person">Per Person</label>
+                    <span id="per-person-value">0.00</span>
+                </div>
+                <div class="result-group">
+                    <label for="tip-per-person">Tip per Person</label>
+                    <span id="tip-per-person-value">0.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
